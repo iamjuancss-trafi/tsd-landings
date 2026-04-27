@@ -1,0 +1,49 @@
+{
+  "$comment": "Manifiesto para herramientas (p. ej. Figma Make / import HTML): entradas de Vite, rutas de build y secciones lógicas. Servido en /landings.json (dev y dist).",
+  "project": "tsd-landings",
+  "repository": "https://github.com/iamjuancss-trafi/tsd-landings",
+  "buildTool": "vite",
+  "figmaMake": {
+    "hint": "Con el sitio publicado, usa la URL pública, o en local: npm run build && npm run preview (o túnel). dist/ contiene HTML estático; imágenes Hair LP1 usan el CDN The Spa Dr. (Webflow) estable.",
+    "sourceRoot": "."
+  },
+  "entries": [
+    {
+      "id": "index",
+      "type": "hub",
+      "title": "tsd-landings — landings en construcción",
+      "source": "index.html",
+      "dist": "dist/index.html"
+    },
+    {
+      "id": "shapermint-review",
+      "type": "landing",
+      "title": "I Tried 8 Different Shapewear Brands",
+      "source": "pages/shapermint-review/index.html",
+      "dist": "dist/pages/shapermint-review/index.html"
+    },
+    {
+      "id": "hairserum-lp1-lead-offer-short",
+      "type": "landing",
+      "title": "5 Reasons Your Hair Is Thinning, And Why Most Products Make It Worse",
+      "source": "pages/hairserum/bty-7459-lp1-lead-offershort-list-tox/index.html",
+      "dist": "dist/pages/hairserum/bty-7459-lp1-lead-offershort-list-tox/index.html",
+      "dataLandingId": "hairserum-lp1",
+      "publishedAlias": "https://try.thespadr.com/pages/hairserum/bty-7459-lp1-lead-offershort-list-tox",
+      "sections": [
+        { "name": "promo-bar", "dom": "article" },
+        { "name": "article-hero", "dom": "main > section" },
+        { "name": "value-prop-banner", "dom": "div.bg-tsd-banner" },
+        { "name": "listicle-1" },
+        { "name": "listicle-2" },
+        { "name": "listicle-3" },
+        { "name": "listicle-4" },
+        { "name": "listicle-5" },
+        { "name": "guarantee" },
+        { "name": "offer-cta", "dom": "div.bg-tsd-ctaBg" },
+        { "name": "footer" },
+        { "name": "mobile-sticky-cta" }
+      ]
+    }
+  ]
+}

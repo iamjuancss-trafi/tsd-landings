@@ -1,291 +1,287 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth" data-landing-id="hairserum-lp1" data-landing-name="The Spa Dr. Hair Serum — Listicle LP1">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>5 Reasons Your Hair Is Thinning, And Why Most Products Make It Worse</title>
   <meta name="description" content="Most hair products coat the strand, not the follicle. Here are 5 reasons why hair thins and how The Spa Dr. Hair Serum works at the root." />
+  <meta property="og:type" content="website" />
+  <link rel="alternate" type="application/json" href="/landings.json" title="tsd-landings manifest" />
   <link rel="icon" href="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/65e9c5d0891fce2e5fa27009_Favicon_TSD.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: { sans: ["Inter", "system-ui", "sans-serif"] },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+            promo: ["Poppins", "system-ui", "sans-serif"],
+          },
           colors: {
-            spa: {
-              green: "#3a6155",
-              "green-light": "#c5d4cf",
-              cream: "#f7f5f2",
-              red: "#c0392b",
+            tsd: {
+              bar: "#2e403b",
+              timer: "#c8202f",
+              updateBg: "#fff8e7",
+              updateBorder: "#e1d0a2",
+              banner: "#406e61",
+              ctaBg: "#d0dee1",
+              tag: "#28474f",
+              btn: "#457a41",
+              accent: "#ba5350",
+              sellout: "#d1e3ca",
+              body: "#333333",
+              muted: "#292929",
             },
           },
+          maxWidth: { article: "864px" },
         },
       },
     };
   </script>
   <style>
-    body { font-family: Inter, system-ui, sans-serif; color: #1a1a1a; }
+    body { font-family: Inter, system-ui, sans-serif; color: #333; }
+    .font-promo { font-family: Poppins, system-ui, sans-serif; }
   </style>
+  <!-- Imágenes: CDN The Spa Dr. (Webflow) — manifiesto y rutas en /landings.json -->
 </head>
-<body class="antialiased bg-white pb-24 md:pb-0">
+<body class="antialiased bg-white text-tsd-body pb-28 md:pb-0" data-landing="hairserum-lp1">
 
-  <!-- Barra anuncio + countdown (equivalente a guarantee-bar) -->
-  <article class="bg-spa-green text-white">
-    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-8 text-center">
-      <div class="space-y-0.5">
-        <p class="font-bold tracking-wide text-sm sm:text-base uppercase">Mother’s Day Sale</p>
-        <p class="text-white/95 text-xs sm:text-sm font-semibold">Up to 55% off + free gifts</p>
+  <!-- section: promo-bar (import / Figma Make) -->
+  <article id="section-promo-bar" class="bg-tsd-bar text-white max-h-[80px] py-2 px-2.5 md:px-4" role="region" aria-label="Promotional offer and countdown">
+    <div class="max-w-article mx-auto flex flex-wrap items-center justify-center gap-4 md:gap-5">
+      <div class="text-center md:text-left">
+        <p class="font-promo font-bold uppercase md:hidden text-[11px] leading-4">Spring Sale</p>
+        <p class="font-promo font-bold uppercase hidden md:block text-base leading-5">Mother’s Day Sale</p>
+        <p class="font-promo font-semibold text-[13px] md:text-base leading-[18px] md:leading-6 tracking-tight text-white">UP TO 50% OFF + FREE GIFTS</p>
       </div>
-      <div class="flex items-stretch gap-1 sm:gap-2 text-spa-green" aria-label="Cuenta regresiva">
-        <div class="flex flex-col items-center justify-center bg-spa-green-light/90 rounded px-2 py-1 min-w-[3rem]">
-          <span class="hours text-lg font-bold tabular-nums leading-none">00</span>
-          <span class="text-[10px] font-semibold uppercase text-spa-green">Hrs</span>
+      <div class="bg-tsd-timer rounded-[5px] px-5 py-2 md:pt-[7px] md:pb-2 shadow-[0px_44px_44px_rgba(23,9,54,0.08)] flex items-stretch gap-1 font-promo text-white" aria-label="Countdown">
+        <div class="flex flex-col items-center justify-center leading-none">
+          <span class="hours text-[22px] font-bold leading-[26px]">00</span>
+          <span class="text-xs font-medium leading-[14px]">HRS</span>
         </div>
-        <span class="self-center font-bold text-spa-green-light">:</span>
-        <div class="flex flex-col items-center justify-center bg-spa-green-light/90 rounded px-2 py-1 min-w-[3rem]">
-          <span class="minutes text-lg font-bold tabular-nums leading-none">00</span>
-          <span class="text-[10px] font-semibold uppercase text-spa-green">Min</span>
+        <span class="flex items-center text-[22px] font-bold leading-[26px] px-0.5">:</span>
+        <div class="flex flex-col items-center justify-center leading-none">
+          <span class="minutes text-[22px] font-bold leading-[26px]">00</span>
+          <span class="text-xs font-medium leading-[14px]">MIN</span>
         </div>
-        <span class="self-center font-bold text-spa-green-light">:</span>
-        <div class="flex flex-col items-center justify-center bg-spa-green-light/90 rounded px-2 py-1 min-w-[3rem]">
-          <span class="seconds text-lg font-bold tabular-nums leading-none">00</span>
-          <span class="text-[10px] font-semibold uppercase text-spa-green">Sec</span>
+        <span class="flex items-center text-[22px] font-bold leading-[26px] px-0.5">:</span>
+        <div class="flex flex-col items-center justify-center leading-none">
+          <span class="seconds text-[22px] font-bold leading-[26px]">00</span>
+          <span class="text-xs font-medium leading-[14px]">SEC</span>
         </div>
       </div>
     </div>
   </article>
 
-  <main>
-    <!-- Cabecera artículo -->
-    <section class="max-w-3xl mx-auto px-4 pt-8 pb-6">
-      <h1 class="text-3xl sm:text-4xl font-bold leading-tight text-neutral-900">
+  <main id="main-content" data-landing-main>
+    <!-- section: article-hero -->
+    <section id="section-article-hero" class="max-w-article mx-auto px-5 md:px-8 lg:px-0 pt-5 md:pt-8 pb-10 md:pb-[50px]">
+      <p class="text-[13px] text-tsd-muted leading-5">
+        <span class="font-normal">HOME » HAIRCARE » </span><span class="font-bold">LATEST NEWS</span>
+      </p>
+
+      <div class="mt-[15px] bg-tsd-updateBg border border-tsd-updateBorder rounded p-[11px]">
+        <p class="text-sm leading-5">
+          <span class="font-bold text-red-600">Update:</span><span class="md:hidden font-normal text-tsd-muted"> The Spa Dr’s Hair Serum is SELLING OUT faster than expected during Spring Sale. Lock in your order NOW to get 50% OFF + FREE GIFTS in the US</span><span class="hidden md:inline font-normal text-tsd-muted"> The Spa Dr’s Hair Serum is SELLING OUT faster than expected during Mother’s Day Sale. Lock in your order NOW to get 50% OFF + FREE GIFTS in the US</span>
+        </p>
+      </div>
+
+      <h1 class="mt-5 md:mt-5 pt-2 md:pt-5 text-[30px] md:text-[50px] font-bold tracking-[-1px] leading-[40px] md:leading-[60px] text-[#333]">
         5 Reasons Your Hair Is Thinning, And Why Most Products Make It Worse
       </h1>
-      <div class="mt-6 flex items-start gap-4">
-        <img
-          src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/66e194cd1a6ec93623ce6b8b_author.png"
-          alt=""
-          width="56"
-          height="56"
-          class="rounded-full w-14 h-14 object-cover shrink-0"
-          loading="lazy"
-        />
-        <div class="text-sm text-neutral-700 space-y-1">
-          <p>By <strong class="text-neutral-900">Beatrice Wilter</strong></p>
-          <p class="timetext text-neutral-600">In partnership with The Spa Dr.</p>
+
+      <div class="flex items-center gap-2.5 py-2.5 mt-2">
+        <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/66e194cd1a6ec93623ce6b8b_author.png" alt="" width="70" height="70" class="rounded-full w-[70px] h-[70px] object-cover shrink-0" loading="lazy" />
+        <div class="text-xs text-[#333] leading-[15px] md:leading-[15px] font-[Arial,sans-serif]">
+          <p>By</p>
+          <p class="font-bold">Beatrice Wilter</p>
+          <p class="timetext mt-0.5">Last updated on Mon, Mar 16 2026</p>
         </div>
       </div>
-      <p class="mt-6 text-sm sm:text-base leading-relaxed text-neutral-800">
+
+      <p class="mt-2 md:mt-0 text-base leading-[25px] tracking-tight text-[#333] max-w-none">
         Most hair products are designed to coat the strand, not support the follicle. That daily coating combined with stress and hormonal shifts, gradually starves the root of what it needs to hold each strand in place. Here are 5 reasons why and what actually works.
       </p>
-      <div class="mt-8 h-px bg-neutral-200" aria-hidden="true"></div>
-    </section>
 
-    <!-- Bloque intro imagen + texto -->
-    <section class="max-w-5xl mx-auto px-4 pb-10">
-      <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
-        <img
-          src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc5cfa9ad3236ada1df2b1_image%201139.avif"
-          alt=""
-          class="w-full lg:w-1/2 rounded-lg object-cover max-h-[420px] lg:max-h-none"
-          loading="lazy"
-        />
-        <div class="lg:w-1/2 space-y-4 text-sm sm:text-base leading-relaxed text-neutral-800">
-          <p>
+      <!-- Intro: desktop fila; móvil apilado (texto, imagen, bold) -->
+      <div class="mt-6 md:mt-[29px] md:pb-[50px] flex flex-col md:flex-row md:items-start gap-5 md:gap-[25px]">
+        <div class="order-2 md:order-1 md:w-[396px] shrink-0 rounded-2xl overflow-hidden aspect-[350/338] md:aspect-auto md:h-[383px]">
+          <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc5cfa9ad3236ada1df2b1_image%201139.avif" alt="" class="w-full h-full object-cover md:scale-[1.14] md:-translate-x-[4%] md:-translate-y-[4%]" loading="lazy" />
+        </div>
+        <div class="order-1 md:order-2 flex-1 min-w-0 space-y-4">
+          <p class="text-[22px] leading-8 text-[#333]">
             Shampoos and conditioners sit on top of your hair, they don’t reach the follicle. Over time, that coating builds up and blocks nutrients from getting through. Add hormonal shifts that weaken the follicle from the inside, and chronic stress that cuts off circulation to the scalp, and the result is the same: a follicle that can’t hold each strand in place.
           </p>
-          <p class="font-bold text-neutral-900">
+          <p class="text-xl md:text-[22px] font-bold leading-[30px] md:leading-8 text-[#333] hidden md:block">
             Your hair isn’t falling because it’s damaged. It’s falling because the follicle underneath is being starved from three directions at once.
           </p>
         </div>
       </div>
+      <p class="text-xl font-bold leading-[30px] text-[#333] -mt-2 mb-6 md:hidden">
+        Your hair isn’t falling because it’s damaged. It’s falling because the follicle underneath is being starved from three directions at once.
+      </p>
     </section>
 
-    <!-- Franja verde -->
-    <div class="bg-spa-green text-white text-center font-semibold text-sm sm:text-base px-4 py-4">
-      Here’s how The Spa Dr. Hair Serum addresses all three causes of thinning; at the root.
+    <!-- section: value-prop -->
+    <div id="section-value-prop" class="w-full bg-tsd-banner text-white py-7 md:h-[180px] md:flex md:items-center md:justify-center px-5" role="region" aria-label="The Spa Dr. Hair Serum value proposition">
+      <p class="max-w-[944px] mx-auto text-center text-2xl md:text-[32px] font-semibold md:font-bold leading-[33px] md:leading-10">
+        <span class="md:hidden">Here’s how The Spa Dr. Hair Serum addresses all three causes of thinning at the root.</span>
+        <span class="hidden md:inline">Here’s how The Spa Dr. Hair Serum addresses all three causes of thinning; at the root.</span>
+      </p>
     </div>
 
-    <!-- Listicle 1–5 -->
-    <section class="max-w-5xl mx-auto px-4 py-10 space-y-12 sm:space-y-16">
-      <!-- 1 -->
-      <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
-        <img
-          src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc4763fd54c6083bfb91ce_FINAL%20HAIR%20COMPA%20(1)%202.avif"
-          alt=""
-          class="w-full lg:w-1/2 rounded-lg object-cover"
-          loading="lazy"
-        />
-        <div class="lg:w-1/2 space-y-4">
-          <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 leading-snug">
-            1. It penetrates Product Buildup and strengthens the follicle from the root.
-          </h2>
-          <div class="text-sm sm:text-base leading-relaxed text-neutral-800 space-y-4">
-            <p>Most hair serums add to the problem. They’re oil-based, they sit on top of the buildup layer, and never reach the follicle underneath. You feel a nice texture. The root gets nothing.</p>
-            <p>
-              <strong>The Spa Dr. Hair Serum is formulated with a water-based mechanism designed to pass through product buildup and absorb directly into the scalp.</strong>
-              Once it reaches the follicle, Acetyl Tetrapeptide-3, a targeted peptide, reinforces the protein anchoring structure that holds each strand in place, so hair stops shedding.*
-            </p>
+    <div class="max-w-article mx-auto px-5 md:px-8 lg:px-0 space-y-10 md:space-y-0">
+      <section id="section-listicle-1" class="md:pt-20 pt-5 flex flex-col md:flex-row md:gap-[25px] md:items-start gap-[21px]" data-listicle="1" aria-labelledby="listicle-1-title">
+        <div class="md:order-1 order-2 w-full max-w-[343px] mx-auto md:mx-0 aspect-square md:aspect-auto md:w-[343px] md:h-[343px] shrink-0 rounded-xl overflow-hidden">
+          <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc4763fd54c6083bfb91ce_FINAL%20HAIR%20COMPA%20(1)%202.avif" alt="" class="w-full h-full object-cover md:scale-[2] md:origin-center" loading="lazy" />
+        </div>
+        <div class="md:order-2 order-1 flex-1 md:max-w-[496px] space-y-2.5">
+          <h2 id="listicle-1-title" class="text-[30px] font-bold leading-[33px] text-[#333]">1. It penetrates Product Buildup and strengthens the follicle from the root.</h2>
+          <div class="text-xl leading-[30px] text-[#333] space-y-4">
+            <p class="md:hidden">Most hair treatments add to the problem. They’re oil-based, they sit on top of the buildup layer, and never reach the follicle underneath. You feel a nice texture. The root gets nothing.</p>
+            <p class="hidden md:block">Most hair serums add to the problem. They’re oil-based, they sit on top of the buildup layer, and never reach the follicle underneath. You feel a nice texture. The root gets nothing.</p>
+            <p><strong>The Spa Dr. Hair Serum is formulated with a water-based mechanism designed to pass through product buildup and absorb directly into the scalp.</strong> Once it reaches the follicle, Acetyl Tetrapeptide-3, a targeted peptide, reinforces the protein anchoring structure that holds each strand in place, so hair stops shedding.*</p>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- 2 -->
-      <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
-        <img
-          src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc61979aef2bae618a5820_image%201140.avif"
-          alt=""
-          class="w-full lg:w-1/2 rounded-lg object-cover"
-          loading="lazy"
-          srcset="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc61979aef2bae618a5820_image%201140-p-500.avif 500w, https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc61979aef2bae618a5820_image%201140.avif 886w"
-          sizes="(max-width: 1024px) 100vw, 50vw"
-        />
-        <div class="lg:w-1/2 space-y-4">
-          <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 leading-snug">
-            2. Visibly Fuller, Thicker-Looking Hair. Not a Temporary Illusion
-          </h2>
-          <div class="text-sm sm:text-base leading-relaxed text-neutral-800 space-y-4">
+      <section id="section-listicle-2" class="md:pt-10 pt-2 flex flex-col md:flex-row md:gap-[25px] md:items-start gap-[21px]" data-listicle="2">
+        <div class="md:order-1 order-2 w-full max-w-[343px] mx-auto md:mx-0 aspect-square md:w-[343px] md:h-[343px] shrink-0 rounded-xl overflow-hidden">
+          <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc61979aef2bae618a5820_image%201140.avif" alt="" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="md:order-2 order-1 flex-1 md:max-w-[496px] space-y-2.5">
+          <h2 class="text-[30px] font-bold leading-[33px] text-[#333]">2. Visibly Fuller, Thicker-Looking Hair. Not a Temporary Illusion</h2>
+          <div class="text-xl leading-[30px] text-[#333] space-y-4">
             <p>Most hair treatments create a one-day effect. By the next wash, it’s gone. That’s because they work on the strand, not the root. They make your hair feel softer or look shinier, but the follicle underneath gets nothing.</p>
-            <p>
-              This serum delivers
-              <strong>Acetyl Tetrapeptide-3 directly to the follicle — a peptide targeted to reach the root and help strengthen the proteins that make up the hair fiber and the structure around the follicle. Strands grow back thicker, and the roots hold on better.*</strong>
-            </p>
+            <p>This serum delivers <strong>Acetyl Tetrapeptide-3 directly to the follicle — a peptide targeted to reach the root and help strengthen the proteins that make up the hair fiber and the structure around the follicle. Strands grow back thicker, and the roots hold on better.*</strong></p>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- 3 -->
-      <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
-        <img
-          src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc5d74d9516013f2b45f19_image%201.avif"
-          alt=""
-          class="w-full lg:w-1/2 rounded-lg object-cover"
-          loading="lazy"
-        />
-        <div class="lg:w-1/2 space-y-4">
-          <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 leading-snug">
-            3. Key Ingredients That Support Your Hair at the Root
-          </h2>
-          <div class="text-sm sm:text-base leading-relaxed text-neutral-800 space-y-4">
+      <section id="section-listicle-3" class="md:pt-10 pt-2 flex flex-col md:flex-row md:gap-[25px] md:items-start gap-[21px]" data-listicle="3">
+        <div class="md:order-1 order-2 w-full max-w-[343px] mx-auto md:mx-0 aspect-square md:w-[343px] md:h-[343px] shrink-0 rounded-xl overflow-hidden">
+          <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc5d74d9516013f2b45f19_image%201.avif" alt="" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="md:order-2 order-1 flex-1 md:max-w-[496px] space-y-2.5">
+          <h2 class="text-[30px] font-bold leading-[33px] text-[#333]">3. Key Ingredients That Support Your Hair at the Root</h2>
+          <div class="text-xl leading-[30px] text-[#333] space-y-4">
             <p>Peptides are the foundation of this formula. Acetyl Tetrapeptide-3 delivers the specific protein support that weakened follicles need to hold each strand in place. Without that protein support, hair releases too early. That’s the shedding you see every day in the drain and on your brush.</p>
             <p>Supporting the peptides, the formula includes Centella Asiatica to calm scalp irritation and restore moisture balance, Ginseng Root Extract to support healthy circulation back to follicles starved by buildup and stress, and Red Clover Flower Extract to help counter the follicle weakening that accelerates with hormonal change.*</p>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- 4 -->
-      <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
-        <img
-          src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69d7e06e446cc122357c35f1_FINAL%20HAIR%20COMPA%20(1)%202.avif"
-          alt=""
-          class="w-full lg:w-1/2 rounded-lg object-cover"
-          loading="lazy"
-        />
-        <div class="lg:w-1/2 space-y-4">
-          <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 leading-snug">
-            4. Clinically Tested for Visibly Fuller-Looking Hair
-          </h2>
-          <div class="text-sm sm:text-base leading-relaxed text-neutral-800 space-y-3">
+      <section id="section-listicle-4" class="md:pt-10 pt-2 flex flex-col md:flex-row md:gap-[25px] md:items-start gap-[21px]" data-listicle="4">
+        <div class="md:order-1 order-2 w-full max-w-[343px] mx-auto md:mx-0 aspect-square md:w-[343px] md:h-[343px] shrink-0 rounded-xl overflow-hidden">
+          <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69d7e06e446cc122357c35f1_FINAL%20HAIR%20COMPA%20(1)%202.avif" alt="" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="md:order-2 order-1 flex-1 md:max-w-[496px] space-y-2.5">
+          <h2 class="text-[30px] font-bold leading-[33px] text-[#333]">4. Clinically Tested for Visibly Fuller-Looking Hair</h2>
+          <div class="text-xl leading-[30px] text-[#333] space-y-4">
             <p>This Hair Serum has been clinically tested for real results. In a 90-day clinical study, women used this serum daily, applying it directly to the scalp:</p>
-            <ul class="space-y-2 font-semibold">
-              <li>97% reported visibly fuller-looking hair</li>
-              <li>94% noticed a visible reduction in shedding</li>
-              <li>100% experienced stronger, more resilient hair with reduced breakage*</li>
-            </ul>
+            <p class="font-bold">97% reported visibly fuller-looking hair</p>
+            <p class="font-bold">94% noticed a visible reduction in shedding</p>
+            <p class="font-bold">100% experienced stronger, more resilient hair with reduced breakage*</p>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- 5 -->
-      <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
-        <img
-          src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc5d714010d73dec54efb1_68937712b9ab36137317bb19_listicle%25209.avif.avif"
-          alt=""
-          class="w-full lg:w-1/2 rounded-lg object-cover"
-          loading="lazy"
-        />
-        <div class="lg:w-1/2 space-y-4">
-          <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 leading-snug">
-            5. Women Are Seeing Real Results
-          </h2>
-          <div class="text-sm sm:text-base leading-relaxed text-neutral-800 space-y-4">
-            <blockquote class="italic border-l-4 border-spa-green pl-4 space-y-2">
-              <p>“Less hair in the drain after just 2 weeks.”</p>
-              <p>“My part line looks fuller. I can actually see the difference.”</p>
-              <p>“I finally stopped dreading brushing my hair.”</p>
-              <p>“My hairstylist asked me what I’ve been doing differently.”</p>
-            </blockquote>
+      <section id="section-listicle-5" class="md:pt-10 pt-2 flex flex-col md:flex-row md:gap-[25px] md:items-start gap-[21px]" data-listicle="5">
+        <div class="md:order-1 order-2 w-full max-w-[343px] mx-auto md:mx-0 aspect-square md:w-[343px] md:h-[343px] shrink-0 rounded-xl overflow-hidden">
+          <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69bc5d714010d73dec54efb1_68937712b9ab36137317bb19_listicle%25209.avif.avif" alt="Customers with The Spa Dr. Hair Serum" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="md:order-2 order-1 flex-1 md:max-w-[496px] space-y-2.5">
+          <h2 class="text-[30px] font-bold leading-[33px] text-[#333]">5. Women Are Seeing Real Results</h2>
+          <div class="text-xl leading-[30px] text-[#333] space-y-4">
+            <p class="italic">“Less hair in the drain after just 2 weeks.”</p>
+            <p class="italic">“My part line looks fuller. I can actually see the difference.”</p>
+            <p class="italic">“I finally stopped dreading brushing my hair.”</p>
+            <p class="italic">“My hairstylist asked me what I’ve been doing differently.”</p>
             <p>Over 17,000 women have already switched to this doctor-formulated serum, earning it more than 11,000 five-star reviews.</p>
           </div>
         </div>
-      </div>
+      </section>
 
-      <div class="max-w-3xl mx-auto pt-4">
-        <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 leading-snug text-center sm:text-left">
-          <span class="text-spa-green">Try it risk-free for 30 days.</span>
-          If you don’t see a visible difference, stronger strands, less shedding, a scalp that feels balanced, you’ll get a full refund.
-          <span class="block mt-2">No questions asked.</span>
-        </h2>
+      <div id="section-guarantee" class="text-center pb-10 md:pb-10 pt-2 md:pt-0 px-2" role="region" aria-label="Guarantee">
+        <p class="text-2xl font-bold text-[#333] leading-[33px] max-w-4xl mx-auto">
+          <span>Try it risk-free for 30 days. </span><span class="font-normal">If you don’t see a visible difference, stronger strands, less shedding, a scalp that feels balanced, you’ll get a full refund. </span><span>No questions asked.</span>
+        </p>
       </div>
-    </section>
+    </div>
 
-    <!-- Oferta / tarjeta -->
-    <div class="bg-spa-cream py-12 px-4">
-      <div class="max-w-lg mx-auto">
-        <div class="text-center mb-4">
-          <span class="inline-block bg-spa-green text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded">Mother’s Day Sale</span>
+    <div id="section-offer-cta" class="bg-tsd-ctaBg px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 pt-6 pb-12 md:pt-[60px] md:pb-20" role="region" aria-label="Limited time offer">
+      <div class="max-w-[720px] mx-auto flex flex-col items-center relative">
+        <div class="bg-tsd-tag rounded-lg px-[18px] md:px-[19px] py-0.5 h-10 flex items-center justify-center z-10 font-promo font-bold text-sm text-white uppercase tracking-tight">
+          <span class="md:hidden">Spring Sale</span>
+          <span class="hidden md:inline">Mother’s Day Sale</span>
         </div>
-        <div class="bg-white rounded-2xl border-2 border-neutral-200 shadow-sm overflow-hidden">
-          <div class="grid grid-cols-2 gap-0">
-            <img
-              src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69ea44fc243c5a2d531417f9_0bb8d874767893ee3b80aea906b7deda_1.avif"
-              alt=""
-              class="w-full h-full object-cover min-h-[140px]"
-              loading="lazy"
-              srcset="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69ea44fc243c5a2d531417f9_0bb8d874767893ee3b80aea906b7deda_1-p-500.avif 500w, https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69ea44fc243c5a2d531417f9_0bb8d874767893ee3b80aea906b7deda_1.avif 880w"
-              sizes="50vw"
-            />
-            <img
-              src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69ea44fc2d7125ded7aded23_2.avif"
-              alt=""
-              class="w-full h-full object-cover min-h-[140px]"
-              loading="lazy"
-            />
-          </div>
-          <div class="p-6 sm:p-8 text-center space-y-4">
-            <div class="flex justify-center items-center gap-3 text-spa-green">
-              <span class="h-px w-8 bg-spa-green/40"></span>
-              <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/68126028040fff99d916437d_christmas-gift.svg" alt="" class="w-8 h-8" width="32" height="32" />
-              <span class="h-px w-8 bg-spa-green/40"></span>
+        <div class="relative w-full -mt-3 md:-mt-[21px] z-0">
+          <!-- Desktop: fila imagen + panel -->
+          <div class="hidden md:flex bg-white border-2 border-black border-dashed overflow-hidden items-stretch min-h-[530px]">
+            <div class="flex-1 min-w-0 relative min-h-[400px]">
+              <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69ea44fc243c5a2d531417f9_0bb8d874767893ee3b80aea906b7deda_1.avif" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+              <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69ea44fc2d7125ded7aded23_2.avif" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
             </div>
-            <p class="text-lg font-bold text-spa-green uppercase tracking-wide">Free gift with your order</p>
-            <h3 class="text-2xl sm:text-3xl font-bold leading-tight">
-              <span class="text-spa-red">Up to 55% off</span><br />
-              for a limited<br />time only!
-            </h3>
-            <p class="text-neutral-600 text-sm">This limited-time deal is in high demand and stock keeps selling out.</p>
-            <a
-              href="https://try.thespadr.com/pages/hairserum/bty-7459-lp2-lead-offershort-list-tox"
-              class="inline-block w-full sm:w-auto min-w-[200px] bg-spa-green text-white font-bold py-3 px-8 rounded-lg hover:opacity-90 transition-opacity"
-            >
-              Get 55% off →
-            </a>
-            <div>
-              <p class="text-sm font-semibold text-neutral-800">Deal ending in:</p>
-              <div class="flex justify-center items-center gap-1 text-spa-red font-bold text-xl mt-1 tabular-nums">
+            <div class="w-[356px] shrink-0 bg-white flex flex-col items-center justify-center gap-2.5 py-8 px-6 border-l border-neutral-200">
+              <div class="flex items-center justify-center gap-1.5 w-full">
+                <span class="h-px w-[21px] bg-[#aaa]"></span>
+                <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/68126028040fff99d916437d_christmas-gift.svg" alt="" width="24" height="24" class="w-6 h-6" />
+                <span class="font-promo font-bold text-xs text-[#292929] tracking-tight">FREE GIFT WITH YOUR ORDER</span>
+                <span class="h-px w-[21px] bg-[#aaa]"></span>
+              </div>
+              <div class="font-promo font-bold text-center text-[32px] leading-[38px]">
+                <span class="text-tsd-accent">UP TO 50% OFF</span><br />
+                <span class="text-[#333]">FOR A LIMITED</span><br />
+                <span class="text-[#333]">TIME ONLY!</span>
+              </div>
+              <p class="font-promo text-base text-center text-[#292929] tracking-tight">This limited-time deal is in high demand and stock keeps selling out.</p>
+              <a href="https://try.thespadr.com/pages/hairserum/bty-7459-lp2-lead-offershort-list-tox" class="w-full bg-tsd-btn text-white font-promo font-bold text-base rounded-[10px] py-5 px-4 text-center hover:opacity-95">GET 50% OFF →</a>
+              <div class="flex items-center justify-center gap-1 font-promo font-bold text-tsd-accent text-base">
+                <span>DEAL ENDING IN:</span>
                 <span class="hours">00</span><span>:</span><span class="minutes">00</span><span>:</span><span class="seconds">00</span>
               </div>
+              <div class="w-full bg-tsd-sellout rounded-lg py-4 px-3 flex items-center justify-center gap-1.5 font-promo text-sm text-[#292929]">
+                <span>Sell-Out Risk: <strong class="text-tsd-accent">High</strong></span>
+                <span class="inline-block w-0.5 h-5 bg-[#260000] mx-1"></span>
+                <strong>FREE Shipping</strong>
+              </div>
+              <p class="font-promo text-sm text-center text-[#292929] tracking-tight">Try it today with a 30-Day Money-Back<br />Guarantee!</p>
             </div>
-            <div class="flex flex-wrap justify-center gap-4 text-xs text-neutral-600 border-t border-neutral-100 pt-4">
-              <span>Sell-out risk: <strong class="text-spa-red">High</strong></span>
-              <span class="hidden sm:inline">|</span>
-              <span><strong>Free shipping</strong></span>
+          </div>
+          <!-- Mobile: columna -->
+          <div class="md:hidden bg-white border-2 border-black border-dashed p-1 overflow-hidden flex flex-col">
+            <div class="relative h-[300px] w-full overflow-hidden">
+              <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69ea44fc243c5a2d531417f9_0bb8d874767893ee3b80aea906b7deda_1.avif" alt="" class="absolute inset-0 w-full h-[170%] object-cover top-[-18%]" loading="lazy" />
+              <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/69ea44fc2d7125ded7aded23_2.avif" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
             </div>
-            <p class="text-xs text-neutral-500">Try it today with a 30-Day Money-Back Guarantee!</p>
+            <div class="flex flex-col items-center gap-2 px-4 py-6">
+              <div class="flex items-center justify-center gap-1.5">
+                <span class="h-px w-[15px] bg-[#aaa]"></span>
+                <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/68126028040fff99d916437d_christmas-gift.svg" alt="" width="24" height="24" />
+                <span class="font-promo font-bold text-xs text-[#292929]">FREE GIFT WITH YOUR ORDER</span>
+                <span class="h-px w-[15px] bg-[#aaa]"></span>
+              </div>
+              <div class="font-promo font-bold text-center text-[32px] leading-[38px]">
+                <span class="text-tsd-accent">UP TO 50% OFF</span><br />
+                <span class="text-[#333]">FOR A LIMITED</span><br />
+                <span class="text-[#333]">TIME ONLY!</span>
+              </div>
+              <p class="font-promo text-sm text-center text-[#292929]">This limited-time deal is in high demand and<br />stock keeps selling out.</p>
+              <a href="https://try.thespadr.com/pages/hairserum/bty-7459-lp2-lead-offershort-list-tox" class="w-full bg-tsd-btn text-white font-promo font-bold text-base rounded-[10px] py-3 px-4 text-center">GET 50% OFF →</a>
+              <div class="flex items-center justify-center gap-1 font-promo font-bold text-[#292929] text-sm">
+                <span>DEAL ENDING IN:</span>
+                <span class="text-tsd-accent hours">00</span><span class="text-tsd-accent">:</span><span class="text-tsd-accent minutes">00</span><span class="text-tsd-accent">:</span><span class="text-tsd-accent seconds">00</span>
+              </div>
+              <div class="w-full max-w-[280px] bg-tsd-sellout rounded-lg py-4 px-3.5 flex items-center justify-center gap-1.5 font-promo text-sm">
+                <span class="text-right">Sell-Out Risk: <strong class="text-tsd-accent">High</strong></span>
+                <span class="inline-block w-0.5 h-5 bg-[#260000]"></span>
+                <strong>FREE Shipping</strong>
+              </div>
+              <p class="font-promo text-sm text-center text-[#292929]">Try it today with a 30-Day Money-Back<br />Guarantee!</p>
+            </div>
           </div>
         </div>
       </div>
@@ -293,33 +289,28 @@
   </main>
 
   <!-- Footer -->
-  <footer class="bg-neutral-900 text-neutral-300 text-sm px-4 py-10">
-    <div class="max-w-3xl mx-auto space-y-6">
-      <div>
-        <p class="font-semibold text-white mb-2">Information</p>
-        <div class="flex flex-wrap gap-4">
-          <a href="https://store.thespadr.com/pages/privacy-policy" class="underline hover:text-white">Privacy Policy</a>
-          <a href="https://store.thespadr.com/pages/terms" class="underline hover:text-white">Terms of Use</a>
-        </div>
+  <footer id="section-site-footer" class="bg-black text-white px-5 sm:px-10 md:px-20 lg:px-36 py-10 space-y-5" role="contentinfo">
+    <div class="flex flex-col items-center gap-5">
+      <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/677fd7d76ef651e884a3aa8a_HAIRCARE.FOOTER.png" alt="The Spa Dr. Haircare" class="hidden md:block w-[300px] h-auto max-w-full" loading="lazy" />
+      <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/677fd7d76ef651e884a3aa8a_HAIRCARE.FOOTER-p-500.png" alt="The Spa Dr. Haircare" class="md:hidden w-[246px] h-auto max-w-full" loading="lazy" />
+      <p class="font-bold text-sm uppercase self-start md:self-center">Information</p>
+      <div class="flex gap-20 md:gap-[120px] text-sm underline">
+        <a href="https://store.thespadr.com/pages/privacy-policy" class="text-white">Privacy Policy</a>
+        <a href="https://store.thespadr.com/pages/terms" class="text-white">Terms of Use</a>
       </div>
-      <p class="text-xs leading-relaxed text-neutral-400 italic text-center sm:text-left">
-        This is an advertisement and not an actual news article, blog, or consumer protection update. The story depicted on this site and the person depicted in the story are not actual news. Rather, this story is based on the results that some people who have used these products have achieved. The results portrayed in the story and in the comments are illustrative, and may not be the results that you achieve with these products. This page could receive compensation for clicks on or purchase of products featured on this site. Advertising disclosure: This website is an advertisement and not a news publication. The owner of this site and of the products and services referred to on this site only provides a service where consumers can obtain and compare.
-      </p>
-      <p class="text-center text-xs text-neutral-500">© Best Haircare Reviews - 2026</p>
     </div>
+    <p class="text-[8px] leading-[14px] text-center text-white max-w-4xl mx-auto font-[Arial,sans-serif] italic md:not-italic">
+      THIS IS AN ADVERTISEMENT AND NOT AN ACTUAL NEWS ARTICLE, BLOG, OR CONSUMER PROTECTION UPDATE.THE STORY DEPICTED ON THIS SITE AND THE PERSON DEPICTED IN THE STORY ARE NOT ACTUAL NEWS. RATHER, THIS STORY IS BASED ON THE RESULTS THAT SOME PEOPLE WHO HAVE USED THESE PRODUCTS HAVE ACHIEVED. THE RESULTS PORTRAYED IN THE STORY AND IN THE COMMENTS ARE ILLUSTRATIVE, AND MAY NOT BE THE RESULTS THAT YOU ACHIEVE WITH THESE PRODUCTS. THIS PAGE COULD RECEIVE COMPENSATION FOR CLICKS ON OR PURCHASE OF PRODUCTS FEATURED ON THIS SITE.ADVERTISING DISCLOSURE:  This website is an advertisement and not a news publication. The owner of this site and of the products and services referred to on this site only provides a service where consumers can obtain and compare.
+    </p>
+    <p class="text-[8px] text-center text-white font-[Arial,sans-serif]">© BEST HAIRCARE REVIEWS - 2026</p>
   </footer>
 
   <!-- Sticky móvil -->
-  <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-neutral-200 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] p-3 safe-area-pb">
-    <a
-      href="https://try.thespadr.com/pages/hairserum/bty-7459-lp2-lead-offershort-list-tox"
-      class="block w-full text-center bg-spa-green text-white font-bold py-3 rounded-lg"
-    >
-      Yes, get 55% off →
-    </a>
-    <div class="flex items-center justify-center gap-2 mt-2 text-[11px] text-neutral-600">
-      <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/6894a4a8b545218fef53cd26_check%20listicle.svg" alt="" width="16" height="16" />
-      <span class="uppercase tracking-wide font-medium">Verified lowest price ever</span>
+  <div id="section-sticky-cta" class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white rounded-t-2xl shadow-[0_-4px_24px_rgba(0,0,0,0.08)] px-4 pt-3 pb-4 border-t border-neutral-100" role="region" aria-label="Mobile offer CTA" data-mobile-sticky-cta>
+    <a href="https://try.thespadr.com/pages/hairserum/bty-7459-lp2-lead-offershort-list-tox" class="block w-full text-center bg-tsd-btn text-white font-promo font-bold text-base rounded-[10px] py-3">YES, GET 50% OFF  →</a>
+    <div class="flex items-center justify-center gap-2 mt-2.5">
+      <img src="https://cdn.prod.website-files.com/6581a4ebeea456b4072fe120/6894a4a8b545218fef53cd26_check%20listicle.svg" alt="" width="20" height="20" />
+      <span class="text-tsd-btn text-xs font-bold uppercase tracking-wide font-[Arial,sans-serif]">Verified lowest price ever</span>
     </div>
   </div>
 
@@ -327,7 +318,7 @@
     (function () {
       var el = document.querySelector(".timetext");
       if (el) {
-        el.textContent = "Last updated on " + new Date().toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric" }) + " · In partnership with The Spa Dr.";
+        el.textContent = "Last updated on " + new Date().toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric" });
       }
     })();
 
